@@ -1,0 +1,15 @@
+Generated_Source/
+codegentemp/
+
+CortexM0/
+CortexM0p/
+CortexM3/
+
+*.cyprj.*
+*.cywrk.*
+
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
